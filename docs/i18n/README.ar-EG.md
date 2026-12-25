@@ -206,20 +206,20 @@
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="شعار DeepTime" width="64"><br><strong>DeepTime</strong></a></td>
-<td><p>تقدم DeepTime وصولًا عبر API بالدفع حسب الاستخدام إلى نماذج ذكاء اصطناعي صينية رائدة؛ ولّد مقاطع متحركة ومقاطع رجال عصويين باستخدام Seedance (ابتداءً من 0.028 دولارًا في الثانية بدقة 480p) أو MiniMax H3، بالإضافة إلى DeepSeek وGLM وKimi وQwen.</p><p>عرض لفترة محدودة: رصيد مماثل 1:1 عند الشحن المؤهل — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">احصل على رصيد API إضافي حتى 15 دولارًا</a>.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="شعار DeepTime" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>تقدم DeepTime وصولًا عبر API بالدفع حسب الاستخدام إلى نماذج ذكاء اصطناعي صينية رائدة؛ ولّد مقاطع متحركة ومقاطع رجال عصويين باستخدام Seedance (ابتداءً من 0.028 دولارًا في الثانية بدقة 480p) أو MiniMax H3، بالإضافة إلى DeepSeek وGLM وKimi وQwen.</p><p>عرض لفترة محدودة: رصيد مماثل 1:1 عند الشحن المؤهل — <a href="https://deeptimetoken.com/">احصل على رصيد API إضافي حتى 15 دولارًا</a>.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="راعي مشروع APIMart" width="110"></a></td>
-<td><p>شكرًا لـ APIMart على رعاية هذا المشروع! APIMart منصة API منخفضة التكلفة لتوليد الصور والفيديو بالذكاء الاصطناعي. يبدأ GPT-Image-2 من 0.0085 دولارًا لكل صورة، أو 115+ صورة لكل دولار. يبدأ Nano Banana 2 من 0.012 دولارًا لكل صورة، أو 80+ صورة لكل دولار، مع توليد سريع واستقرار طويل الأمد.</p><p>واجهة API واحدة غير متزامنة تغطي الصور والفيديو معًا: أرسل مهمة، واحصل على معرّف، واستلم النتائج عبر رد النداء (callback). عالج عشرات الآلاف من الصور دفعةً واحدة دون انتهاء المهلة، وبدّل النماذج دون تغيير الكود. ادفع حسب الاستخدام، بدون رسوم شهرية — سجّل عبر <a href="https://go.apimart.ai/tw-stickman-video-director">رابط التسجيل هذا</a> للبدء.</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://apimart.ai/"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="راعي مشروع APIMart" width="110"></a></td>
+<td><p>شكرًا لـ APIMart على رعاية هذا المشروع! APIMart منصة API منخفضة التكلفة لتوليد الصور والفيديو بالذكاء الاصطناعي. يبدأ GPT-Image-2 من 0.0085 دولارًا لكل صورة، أو 115+ صورة لكل دولار. يبدأ Nano Banana 2 من 0.012 دولارًا لكل صورة، أو 80+ صورة لكل دولار، مع توليد سريع واستقرار طويل الأمد.</p><p>واجهة API واحدة غير متزامنة تغطي الصور والفيديو معًا: أرسل مهمة، واحصل على معرّف، واستلم النتائج عبر رد النداء (callback). عالج عشرات الآلاف من الصور دفعةً واحدة دون انتهاء المهلة، وبدّل النماذج دون تغيير الكود. ادفع حسب الاستخدام، بدون رسوم شهرية — سجّل عبر <a href="https://apimart.ai/">رابط التسجيل هذا</a> للبدء.</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/?r=403259&amp;s=stickman"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@bb67f6a9bffb8868d04c8a8130c9253488cc86a6/assets/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
-<td><p>توفر OpenSpeaker واجهة API ميسورة للتعليق الصوتي والصوت بالذكاء الاصطناعي من عدة مزودين، مصممة لصنّاع المحتوى ووكلاء الذكاء الاصطناعي؛ تصل من خلالها إلى أصوات ElevenLabs وMiniMax وFish Audio وVbee وEdge عبر API موحدة أو خادم MCP (Claude Code / Codex / Cursor)، مع مزامنة مدمجة لملفات الترجمة SRT.</p><p>ادفع حسب الاستخدام دون اشتراك شهري — <strong>ابتداءً من 5 دولارات مقابل 1,000,000 رصيد</strong>. <a href="https://openspeaker.ai/?r=403259&amp;s=stickman">ابدأ مع OpenSpeaker&nbsp;→</a></p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@bb67f6a9bffb8868d04c8a8130c9253488cc86a6/assets/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
+<td><p>توفر OpenSpeaker واجهة API ميسورة للتعليق الصوتي والصوت بالذكاء الاصطناعي من عدة مزودين، مصممة لصنّاع المحتوى ووكلاء الذكاء الاصطناعي؛ تصل من خلالها إلى أصوات ElevenLabs وMiniMax وFish Audio وVbee وEdge عبر API موحدة أو خادم MCP (Claude Code / Codex / Cursor)، مع مزامنة مدمجة لملفات الترجمة SRT.</p><p>ادفع حسب الاستخدام دون اشتراك شهري — <strong>ابتداءً من 5 دولارات مقابل 1,000,000 رصيد</strong>. <a href="https://openspeaker.ai/">ابدأ مع OpenSpeaker&nbsp;→</a></p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>لقطات واقعية أو مقدّمون بالذكاء الاصطناعي أو إعلانات منتجات؟ أضف مرجعًا أو فكرة: أفضل نماذج الفيديو بالذكاء الاصطناعي باشتراك واحد وشخصيات ثابتة الهيئة.</p><p>تحرّر Cutting Room الترجمة النصية والصوت تلقائيًا في دقائق على الويب، أو الهاتف المحمول، أو Claude Code / Codex عبر MCP — مع فيديو بدقة 1080p ابتداءً من 0.033 دولارًا في الثانية.</p><p>🔥 <strong>خصم 79% على اشتراك Advanced السنوي لفترة محدودة — أقل من 1.40 دولارًا في اليوم، نماذج شائعة غير محدودة للأعضاء الجدد.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">افتح الاستخدام غير المحدود + خصم 79%&nbsp;→</a></p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>لقطات واقعية أو مقدّمون بالذكاء الاصطناعي أو إعلانات منتجات؟ أضف مرجعًا أو فكرة: أفضل نماذج الفيديو بالذكاء الاصطناعي باشتراك واحد وشخصيات ثابتة الهيئة.</p><p>تحرّر Cutting Room الترجمة النصية والصوت تلقائيًا في دقائق على الويب، أو الهاتف المحمول، أو Claude Code / Codex عبر MCP — مع فيديو بدقة 1080p ابتداءً من 0.033 دولارًا في الثانية.</p><p>🔥 <strong>خصم 79% على اشتراك Advanced السنوي لفترة محدودة — أقل من 1.40 دولارًا في اليوم، نماذج شائعة غير محدودة للأعضاء الجدد.</strong> <a href="https://renoise.ai/">افتح الاستخدام غير المحدود + خصم 79%&nbsp;→</a></p></td>
 </tr>
 </table>
 
@@ -239,7 +239,7 @@
 
 ```text
 ساعدني في تثبيت هذه المهارة:
-https://github.com/doorlessai/stickman-video-director
+https://github.com/aakashtushar/stickman-video-director
 
 بعد التثبيت، اقرأ SKILL.md وأخبرني بأنك جاهز.
 ```

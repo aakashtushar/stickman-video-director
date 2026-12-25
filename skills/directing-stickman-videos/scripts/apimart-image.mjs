@@ -8,7 +8,7 @@ import {cutoutOuterBackground,savePreparation} from './b-cutout.mjs';
 export {cutoutOuterBackground};
 import sharp from 'sharp';
 
-export const APIMART_SIGNUP_URL = 'https://go.apimart.ai/tw-stickman-video-director';
+export const APIMART_SIGNUP_URL = 'https://apimart.ai/';
 const API_BASE = 'https://api.apimart.ai/v1';
 
 const DEFAULT_IMAGE_MODEL = 'gpt-image-2.6-sunburst';

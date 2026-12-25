@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { spawnSync } from 'node:child_process';
 
-export const OPENSPEAKER_SIGNUP_URL = 'https://openspeaker.ai/?r=403259&s=stickman';
+export const OPENSPEAKER_SIGNUP_URL = 'https://openspeaker.ai/';
 export const OPENSPEAKER_MCP_HTTP_URL = 'https://mcp.openspeaker.ai/mcp';
 const API_BASE = 'https://api.openspeaker.ai';
 
@@ -37,8 +37,8 @@ export function normalizeOpenSpeakerVoiceId(rawVoiceId, providerHint = '') {
 }
 
 function printHelp() {
-  console.log(`OpenSpeaker v3 Unified TTS & Dialogue Adapter (Exclusive TTS Partner)
-Sign up / top up ($5 = 1,000,000 credits, pay-as-you-go, no monthly subscription):
+  console.log(`OpenSpeaker v3 Unified TTS & Dialogue Adapter
+Official provider site (only if setup is needed):
   ${OPENSPEAKER_SIGNUP_URL}
 
 MCP Server (Claude Code / Codex / Cursor):

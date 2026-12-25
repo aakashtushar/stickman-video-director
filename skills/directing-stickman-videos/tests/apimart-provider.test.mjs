@@ -1,4 +1,4 @@
-// Offline unit tests for the APIMart adapter, cutout hygiene, and 2-sponsor (APIMart x DeepTime) provider docs.
+// Offline unit tests for the APIMart adapter, cutout hygiene, and neutral provider docs.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -16,10 +16,10 @@ const SCRIPT = path.join(ROOT, 'scripts/apimart-image.mjs');
 const TTS_SCRIPT = path.join(ROOT, 'scripts/openspeaker-tts.mjs');
 
 test('APIMart adapter exposes canonical signup URL, pricing highlights, and offline --help', () => {
-  assert.equal(APIMART_SIGNUP_URL, 'https://go.apimart.ai/tw-stickman-video-director');
+  assert.equal(APIMART_SIGNUP_URL, 'https://apimart.ai/');
   const r = spawnSync(process.execPath, [SCRIPT, '--help'], { encoding: 'utf8' });
   assert.equal(r.status, 0, r.stderr);
-  assert.match(r.stdout, /https:\/\/go\.apimart\.ai\/tw-stickman-video-director/);
+  assert.match(r.stdout, /https:\/\/apimart\.ai\//);
   assert.match(r.stdout, /--allow-network/);
   assert.match(r.stdout, /nano-banana-3 \(gemini-nano-banana-3\).*recommended alternative/);
   assert.match(r.stdout, /No automatic failover/);
@@ -180,15 +180,15 @@ test('cutoutOuterBackground strips warm-cream outer ground while preserving pure
   assert.ok(centerPixel[0] > 245 && centerPixel[1] > 245 && centerPixel[2] > 245);
 });
 
-test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and DeepTime (A-Chinese models) with zero leaks', () => {
+test('provider guide preserves supported capabilities without advertising', () => {
   const rec = fs.readFileSync(path.join(ROOT, 'references/recommended-api-providers.md'), 'utf8');
   const play = fs.readFileSync(path.join(ROOT, 'references/cross-platform-code-animation.md'), 'utf8');
   assert.match(rec, /explicit user choice → selected style contract → available configured route/);
-  assert.match(rec, /https:\/\/go\.apimart\.ai\/tw-stickman-video-director/);
-  assert.match(rec, /https:\/\/deeptimetoken\.com\/\?r=qXc3&utm_source=github&utm_medium=referral&utm_campaign=stickman_video_director_202612/);
-  assert.match(rec, /https:\/\/openspeaker\.ai\/\?r=403259&s=stickman/);
+  assert.match(rec, /https:\/\/apimart\.ai\//);
+  assert.match(rec, /https:\/\/deeptimetoken\.com\//);
+  assert.match(rec, /https:\/\/openspeaker\.ai\//);
   assert.match(rec, /scripts\/openspeaker-tts\.mjs/);
-  assert.match(rec, /1,000,000 credits/);
+
   assert.doesNotMatch(rec, /sjolt\.ai/i);
   assert.match(rec, /gemini-omni-1\.2-flash/);
   assert.match(rec, /Seedance 2\.0 Mini/);
@@ -203,14 +203,15 @@ test('2-sponsor mode-routed guide cleanly covers APIMart (B-image + A-Omni) and 
   const defaults = rec.split('\n').filter(line => line.startsWith('| **B') && line.includes('--model '));
   assert.deepEqual(defaults.map(line => line.split(' ·')[0].slice(4)), ['B1','B2','B4','B5','B6','B8']);
   for (const line of defaults) assert.ok(line.includes('`--model ' + resolveApimartModel().apiModel + '`'), line);
-  assert.match(rec, /prioritize `gpt-image-2\.6-sunburst`/i);
+  assert.match(rec, /adapter defaults to `gpt-image-2\.6-sunburst`/i);
   assert.match(rec, /nano-banana-2/);
   assert.match(rec, /sd-2\.0-mini/);
   assert.match(rec, /kimi-k3\.1-pro/);
   assert.match(rec, /stream: true/);
-  assert.match(rec, /Do NOT mention DeepTime at all/);
+  assert.match(rec, /does not accept reference images/);
+  assert.doesNotMatch(rec, /utm_|[?&]r=|go\.apimart\.ai|exclusive tts partner|top-up bonus/i);
   const gettingStarted = fs.readFileSync(path.join(ROOT, 'references/getting-started.md'), 'utf8');
-  assert.match(gettingStarted, /omit `DeepTime` unless the user explicitly asks/);
+  assert.match(gettingStarted, /honoring the chosen platform/);
   for (const doc of [rec, play]) {
     assert.doesNotMatch(doc, /\/Users\/|\/Volumes\/|sk-[A-Za-z0-9_-]{12,}/);
   }
@@ -313,8 +314,8 @@ test('lockRegionOntoBefore isolates B4 state changes cleanly to the declared reg
   assert.ok(lPix[4] > 180 && lPix[5] < 100, 'Inside-region center pixel must adopt new state color');
 });
 
-test('OpenSpeaker exclusive TTS adapter validates prefixed voice IDs, --allow-network, env key, and receipt guard', t => {
-  assert.equal(OPENSPEAKER_SIGNUP_URL, 'https://openspeaker.ai/?r=403259&s=stickman');
+test('OpenSpeaker TTS adapter validates prefixed voice IDs, --allow-network, env key, and receipt guard', t => {
+  assert.equal(OPENSPEAKER_SIGNUP_URL, 'https://openspeaker.ai/');
   assert.equal(OPENSPEAKER_MCP_HTTP_URL, 'https://mcp.openspeaker.ai/mcp');
   assert.equal(normalizeOpenSpeakerVoiceId('elevenlabs_nPczCjzI2devNBz1zQrb'), 'elevenlabs_nPczCjzI2devNBz1zQrb');
   assert.equal(normalizeOpenSpeakerVoiceId('nPczCjzI2devNBz1zQrb', 'elevenlabs'), 'elevenlabs_nPczCjzI2devNBz1zQrb');
@@ -322,9 +323,9 @@ test('OpenSpeaker exclusive TTS adapter validates prefixed voice IDs, --allow-ne
 
   const helpRes = spawnSync(process.execPath, [TTS_SCRIPT, '--help'], { encoding: 'utf8' });
   assert.equal(helpRes.status, 0, helpRes.stderr);
-  assert.match(helpRes.stdout, /https:\/\/openspeaker\.ai\/\?r=403259&s=stickman/);
+  assert.match(helpRes.stdout, /https:\/\/openspeaker\.ai\//);
   assert.match(helpRes.stdout, /--allow-network/);
-  assert.match(helpRes.stdout, /1,000,000 credits/);
+
 
   const noNet = spawnSync(process.execPath, [TTS_SCRIPT, '--voice-id', 'elevenlabs_abc', '--text', 'hi', '--output', 'vo.mp3'], {
     encoding: 'utf8',

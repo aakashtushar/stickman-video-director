@@ -206,20 +206,20 @@
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 公式ロゴ" width="64"><br><strong>DeepTime</strong></a></td>
-<td><p>DeepTime は中国の主要 AI モデルを従量課金で使える API プラットフォームです。Seedance（480p 約 $0.028/秒〜）や MiniMax H3 でのアニメ・棒人間動画生成に加え、DeepSeek・GLM・Kimi・Qwen なども利用できます。</p><p>期間限定特典：対象チャージで 1:1 の同額クレジットを付与 — <a href="https://deeptimetoken.com/?r=qXc3&amp;utm_source=github&amp;utm_medium=referral&amp;utm_campaign=stickman_video_director_202612&amp;utm_content=readme_partner_logo_v1">最大 $15 のボーナス API クレジットを受け取る</a>。</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-deeptime"></a><a href="https://deeptimetoken.com/"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@202bd8fe0fbab4e683e8a8ad1e59d430d0e49319/assets/sponsors/deeptime.png" alt="DeepTime 公式ロゴ" width="64"><br><strong>DeepTime</strong></a></td>
+<td><p>DeepTime は中国の主要 AI モデルを従量課金で使える API プラットフォームです。Seedance（480p 約 $0.028/秒〜）や MiniMax H3 でのアニメ・棒人間動画生成に加え、DeepSeek・GLM・Kimi・Qwen なども利用できます。</p><p>期間限定特典：対象チャージで 1:1 の同額クレジットを付与 — <a href="https://deeptimetoken.com/">最大 $15 のボーナス API クレジットを受け取る</a>。</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://go.apimart.ai/tw-stickman-video-director"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
-<td><p>本プロジェクトをスポンサーとしてご支援いただいている APIMart に心より御礼申し上げます！APIMart は AI 画像・動画生成に特化した低価格 API プラットフォームです。GPT-Image-2 は1枚 $0.0085 から（1ドルで115枚以上）、Nano Banana 2 は1枚 $0.012 から（1ドルで80枚以上）利用でき、高速生成と長期的な安定性を兼ね備えています。</p><p>画像と動画を共通の非同期 API で処理し、タスクを送信して ID を受け取り、コールバックで結果を取得できます。数万枚の一括生成でもタイムアウトせず、モデルを変えてもコードの変更は不要。月額料金なしの従量課金です — こちらの<a href="https://go.apimart.ai/tw-stickman-video-director">登録リンク</a>から登録してすぐ利用を始められます。</p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-apimart"></a><a href="https://apimart.ai/"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@4bfb93bb0c8053369a78576102f51b1be2f68856/assets/sponsors/apimart.png" alt="APIMart" width="110"></a></td>
+<td><p>本プロジェクトをスポンサーとしてご支援いただいている APIMart に心より御礼申し上げます！APIMart は AI 画像・動画生成に特化した低価格 API プラットフォームです。GPT-Image-2 は1枚 $0.0085 から（1ドルで115枚以上）、Nano Banana 2 は1枚 $0.012 から（1ドルで80枚以上）利用でき、高速生成と長期的な安定性を兼ね備えています。</p><p>画像と動画を共通の非同期 API で処理し、タスクを送信して ID を受け取り、コールバックで結果を取得できます。数万枚の一括生成でもタイムアウトせず、モデルを変えてもコードの変更は不要。月額料金なしの従量課金です — こちらの<a href="https://apimart.ai/">登録リンク</a>から登録してすぐ利用を始められます。</p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/?r=403259&amp;s=stickman"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@bb67f6a9bffb8868d04c8a8130c9253488cc86a6/assets/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
-<td><p>OpenSpeaker はクリエイターや AI エージェント向けの高コスパなマルチプロバイダー AI 音声・オーディオ API です。単一の統合 API または MCP サーバー（Claude Code / Codex / Cursor 対応）から ElevenLabs、MiniMax、Fish Audio、Vbee、Edge の音声ライブラリを利用でき、SRT 字幕のタイムスタンプ同期も標準搭載しています。</p><p>月額サブスク不要の従量課金制で、<strong>$5 で 1,000,000 クレジットから利用可能</strong>。<a href="https://openspeaker.ai/?r=403259&amp;s=stickman">OpenSpeaker を始める&nbsp;→</a></p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@bb67f6a9bffb8868d04c8a8130c9253488cc86a6/assets/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
+<td><p>OpenSpeaker はクリエイターや AI エージェント向けの高コスパなマルチプロバイダー AI 音声・オーディオ API です。単一の統合 API または MCP サーバー（Claude Code / Codex / Cursor 対応）から ElevenLabs、MiniMax、Fish Audio、Vbee、Edge の音声ライブラリを利用でき、SRT 字幕のタイムスタンプ同期も標準搭載しています。</p><p>月額サブスク不要の従量課金制で、<strong>$5 で 1,000,000 クレジットから利用可能</strong>。<a href="https://openspeaker.ai/">OpenSpeaker を始める&nbsp;→</a></p></td>
 </tr>
 <tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>実写風映像、AIプレゼンター、商品広告が必要ですか？参考動画やアイデアを Renoise AI に入れるだけで、世界の主要動画AIモデルを1つの契約で利用でき、長尺ワンカットも一貫したキャラクターで生成できます。</p><p>Cutting Room が無音カット・字幕・効果音を数分で自動編集。Web・アプリ・Claude Code / Codex（MCP）に対応し、1080p 動画は秒単価 $0.033〜。</p><p>🔥 <strong>Advanced 年間プランが期間限定 79% OFF — 1日 $1.40 未満、新規会員は人気モデルが無制限生成。</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=stickman-video-director-chen-202612">無制限生成 + 79% OFF を解除&nbsp;→</a></p></td>
+<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/"><img src="https://cdn.jsdelivr.net/gh/doorlessai/stickman-video-director@5f5985c73757a643925e06cd010767684c1e926a/assets/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
+<td><p>実写風映像、AIプレゼンター、商品広告が必要ですか？参考動画やアイデアを Renoise AI に入れるだけで、世界の主要動画AIモデルを1つの契約で利用でき、長尺ワンカットも一貫したキャラクターで生成できます。</p><p>Cutting Room が無音カット・字幕・効果音を数分で自動編集。Web・アプリ・Claude Code / Codex（MCP）に対応し、1080p 動画は秒単価 $0.033〜。</p><p>🔥 <strong>Advanced 年間プランが期間限定 79% OFF — 1日 $1.40 未満、新規会員は人気モデルが無制限生成。</strong> <a href="https://renoise.ai/">無制限生成 + 79% OFF を解除&nbsp;→</a></p></td>
 </tr>
 </table>
 
@@ -239,7 +239,7 @@
 
 ```text
 このSkillをインストールしてください：
-https://github.com/doorlessai/stickman-video-director
+https://github.com/aakashtushar/stickman-video-director
 
 インストール後にSKILL.mdを読み、準備ができたことを教えてください。
 ```
